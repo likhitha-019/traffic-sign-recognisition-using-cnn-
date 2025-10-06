@@ -1,0 +1,25 @@
+# Ignore Python virtual environments
+venv/
+myenv/
+traffic_sign_env/
+
+# Ignore Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore IDE/project settings
+.vscode/
+.idea/
+
+# Ignore data and model checkpoints if needed
+*.h5
+*.ckpt
+*.pth
+*.pt
+*.log
+
+# Ignore system files
+.DS_Store
+Thumbs.db
